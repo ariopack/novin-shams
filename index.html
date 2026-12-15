@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111923">
+  <title>شرکت چاپ و بسته‌بندی نوین شمس</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, sans-serif;
+      background: #111923;
+      color: white;
+      direction: rtl;
+    }
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ffffff22;
+    }
+    .logo { color: #d7ad70; font-size: 23px; font-weight: bold; }
+    nav a { color: white; text-decoration: none; margin: 0 10px; font-size: 13px; }
+    .hero {
+      min-height: 490px;
+      padding: 100px 8%;
+      background: linear-gradient(120deg,#172634,#111923);
+    }
+    .hero small { color: #d7ad70; }
+    h1 { font-size: clamp(32px,5vw,55px); line-height: 1.8; }
+    h1 span { color: #d7ad70; }
+    p { color: #c1c8ce; line-height: 2.2; }
+    .btn {
+      display: inline-block;
+      background: #d7ad70;
+      color: #111923;
+      padding: 13px 23px;
+      text-decoration: none;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    h2 { color: #d7ad70; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #202e3a;
+      padding: 25px;
+      border: 1px solid #ffffff18;
+      border-radius: 8px;
+    }
+    .card h3 { color: #e2c18d; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #0b1118;
+      color: #aab4bb;
+    }
+    @media(max-width:600px) {
+      header { flex-wrap: wrap; gap: 15px; }
+      nav { width: 100%; }
+      nav a { margin: 0 5px; font-size: 11px; }
+      .hero { padding: 65px 7%; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">نوین شمس</div>
+  <nav>
+    <a href="#home">خانه</a>
+    <a href="#products">محصولات</a>
+    <a href="#services">خدمات</a>
+    <a href="#contact">تماس</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <small>شرکت چاپ و بسته‌بندی نوین شمس</small>
+  <h1>بسته‌بندی حرفه‌ای،<br><span>اعتبار ماندگار</span></h1>
+  <p>تولید انواع جعبه مقوایی و ارائه خدمات تخصصی چاپ و بسته‌بندی</p>
+  <a class="btn" href="#contact">درخواست استعلام قیمت</a>
+</section>
+
+<section id="products">
+  <h2>محصولات ما</h2>
+  <div class="cards">
+    <div class="card"><h3>جعبه مقوایی</h3><p>تولید سفارشی</p></div>
+    <div class="card"><h3>جعبه دایکاتی</h3><p>قالب اختصاصی</p></div>
+    <div class="card"><h3>جعبه کیبوردی</h3><p>بسته‌بندی مقاوم</p></div>
+    <div class="card"><h3>جعبه درب دارویی</h3><p>ساختار اختصاصی</p></div>
+    <div class="card"><h3>جعبه بیرون‌بر</h3><p>بسته‌بندی غذا</p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>خدمات چاپ و تکمیلی</h2>
+  <div class="cards">
+    <div class="card"><h3>چاپ فلکسو چهاررنگ</h3></div>
+    <div class="card"><h3>چاپ افست چهاررنگ</h3></div>
+    <div class="card"><h3>طراحی و کلیشه‌سازی</h3></div>
+    <div class="card"><h3>لمینت و سلفون‌کشی</h3></div>
+    <div class="card"><h3>ورنی و طلاکوب</h3></div>
+    <div class="card"><h3>پوشش UV</h3></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>ارتباط با نوین شمس</h2>
+  <p>برای دریافت اطلاعات و استعلام قیمت با کارشناسان شرکت تماس بگیرید.</p>
+  <p>اطلاعات تماس در نسخه نهایی تکمیل خواهد شد.</p>
+</section>
+</main>
+
+<footer>
+  © شرکت چاپ و بسته‌بندی نوین شمس
+</footer>
+</body>
+</html>
