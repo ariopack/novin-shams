@@ -4,493 +4,415 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#151515">
-<meta name="description" content="نوین شمس؛ تولید انواع کارتن سه‌لایه، پنج‌لایه، کارتن چاپی، لمینتی و دایکاتی">
+<meta name="description" content="نوین شمس، تولیدکننده تخصصی انواع کارتن و بسته‌بندی سه‌لایه و پنج‌لایه">
 <title>نوین شمس | NOVIN SHAMS</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
 :root{
- --black:#151515;
- --dark:#202020;
- --card:#252525;
- --gold:#D6AC55;
- --cream:#F5F0E5;
- --muted:#b9b9b9;
+--gold:#d5ad62;
+--dark:#101010;
+--panel:#191919;
+--muted:#aaa;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth}
 body{
- font-family:'Vazirmatn',sans-serif;
- background:var(--black);
- color:var(--cream);
- line-height:1.9;
+font-family:'Vazirmatn',Tahoma,sans-serif;
+background:var(--dark);
+color:#fff;
+line-height:1.9;
 }
 a{text-decoration:none;color:inherit}
-button,input,textarea{font:inherit}
-.container{width:min(1180px,92%);margin:auto}
-.gold{color:var(--gold)}
-.section{padding:85px 0}
-.section-head{text-align:center;margin-bottom:42px}
-.section-head h2{font-size:clamp(25px,4vw,36px);color:var(--gold)}
-.section-head p{color:var(--muted);margin-top:8px}
-
-/* Header */
+.container{width:min(1150px,91%);margin:auto}
 header{
- position:sticky;top:0;z-index:100;
- background:rgba(21,21,21,.97);
- border-bottom:1px solid #51432b;
- backdrop-filter:blur(12px);
+position:sticky;top:0;z-index:20;
+background:rgba(12,12,12,.96);
+border-bottom:1px solid #393027;
 }
 .nav{
- min-height:82px;display:flex;align-items:center;
- justify-content:space-between;gap:20px;
+min-height:78px;display:flex;
+align-items:center;justify-content:space-between;
+gap:20px;flex-wrap:wrap;
 }
-.brand{display:flex;align-items:center;gap:13px}
-.logo{
- width:49px;height:49px;border:2px solid var(--gold);
- border-radius:8px;display:grid;place-items:center;
- position:relative;color:var(--gold);font-size:25px;font-weight:900;
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{
+width:48px;height:42px;border:2px solid var(--gold);
+display:grid;place-items:center;
+color:var(--gold);font-size:23px;
+transform:skew(-7deg);
 }
-.logo:after{
- content:"";position:absolute;inset:6px;
- border:1px solid var(--gold);opacity:.5;
-}
-.brand strong{display:block;color:var(--gold);font-size:21px}
-.brand small{display:block;color:#ccc;font-size:10px;letter-spacing:2px}
-nav{display:flex;align-items:center;gap:22px;font-size:13px}
-nav a{transition:.2s}
+.logo strong{display:block;color:var(--gold);font-size:19px;letter-spacing:2px}
+.logo small{color:#aaa;font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:#ddd}
 nav a:hover{color:var(--gold)}
 .btn{
- display:inline-flex;align-items:center;justify-content:center;
- padding:12px 23px;background:var(--gold);color:#171717;
- border-radius:5px;font-weight:800;border:1px solid var(--gold);
- transition:.25s;cursor:pointer;
+display:inline-block;background:var(--gold);
+color:#15110a;padding:11px 22px;
+border-radius:4px;font-weight:700;font-size:13px;
+border:1px solid var(--gold);cursor:pointer;
 }
-.btn:hover{background:#f0d18a;transform:translateY(-2px)}
-.btn-outline{background:transparent;color:var(--gold)}
-.btn-outline:hover{background:var(--gold);color:#171717}
-
-/* Hero */
+.btn.outline{background:transparent;color:var(--gold)}
 .hero{
- min-height:590px;display:flex;align-items:center;
- background:
- linear-gradient(90deg,rgba(0,0,0,.35),rgba(15,15,15,.94) 85%),
- url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1800&q=85') center/cover;
- border-bottom:1px solid #403522;
+min-height:590px;display:flex;align-items:center;
+background:
+linear-gradient(90deg,rgba(0,0,0,.25),#101010 85%),
+radial-gradient(ellipse at 20% 50%,#594326 0%,#252019 35%,#101010 75%);
+position:relative;overflow:hidden;
 }
-.hero-content{max-width:680px;padding:90px 0}
-.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px}
-.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.55;margin:17px 0}
-.hero p{color:#ddd;font-size:16px;max-width:590px;margin-bottom:30px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-label{
- display:inline-block;border:1px solid #8e713a;color:var(--gold);
- padding:5px 14px;border-radius:30px;font-size:12px;margin-bottom:10px;
+.hero:after{
+content:"";position:absolute;left:-100px;bottom:-180px;
+width:500px;height:500px;border:1px solid #94713d;
+transform:rotate(35deg);opacity:.25;
 }
-
-/* Features */
-.features{
- display:grid;grid-template-columns:repeat(4,1fr);
- gap:15px;margin-top:-35px;position:relative;z-index:2;
+.hero-content{max-width:650px;padding:85px 0;position:relative;z-index:2}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(35px,6vw,65px);line-height:1.35;margin:18px 0}
+h1 span{color:var(--gold)}
+.hero p{color:#ccc;max-width:570px;margin-bottom:28px}
+.hero-art{
+position:absolute;left:5%;bottom:55px;width:300px;height:270px;
+opacity:.8;
+}
+.box-art{
+position:absolute;width:190px;height:150px;
+background:linear-gradient(135deg,#bd9656,#73502a);
+border:2px solid #e0bb78;
+transform:skewY(-12deg) rotate(-4deg);
+box-shadow:20px 25px 45px #000;
+}
+.box-art:before{
+content:"NOVIN SHAMS";position:absolute;
+top:45%;left:0;right:0;text-align:center;
+color:#332313;font-size:17px;font-weight:800;
+letter-spacing:2px;
+}
+.box-art:after{
+content:"";position:absolute;top:-35px;left:0;
+width:100%;height:35px;
+background:#dfbd82;transform:skewX(-45deg);
+transform-origin:bottom;
+}
+.box-art.one{left:20px;top:70px}
+.box-art.two{
+left:100px;top:10px;width:145px;height:115px;
+transform:skewY(-12deg) rotate(5deg);opacity:.8;
+}
+section{padding:85px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{font-size:30px}
+.section-head h2 span{color:var(--gold)}
+.section-head p{color:var(--muted);font-size:14px;margin-top:8px}
+.about-grid{
+display:grid;grid-template-columns:1fr 1fr;
+gap:45px;align-items:center;
+}
+.about-visual{
+min-height:300px;border:1px solid #70552e;
+background:radial-gradient(circle,#4b3922,#17130e 70%);
+display:grid;place-items:center;padding:30px;
+}
+.about-visual .box-art{position:relative;left:auto;top:auto}
+.about-text h2{font-size:28px;margin-bottom:15px}
+.about-text p{color:#bbb;margin-bottom:15px}
+.gold-line{width:65px;height:3px;background:var(--gold);margin:18px 0}
+.products{background:#151515}
+.product-grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.product{
+background:var(--panel);border:1px solid #333;
+overflow:hidden;transition:.3s;
+}
+.product:hover{transform:translateY(-7px);border-color:var(--gold)}
+.product-visual{
+height:190px;display:grid;place-items:center;
+background:radial-gradient(circle at center,#594326,#211b13 70%);
+overflow:hidden;
+}
+.mini-box{
+width:135px;height:100px;position:relative;
+background:linear-gradient(135deg,#d2b17b,#8a6639);
+border:2px solid #e3c28c;
+box-shadow:12px 15px 25px #000;
+transform:skewY(-8deg);
+}
+.mini-box:before{
+content:"NOVIN SHAMS";position:absolute;
+top:40%;left:0;right:0;text-align:center;
+font-size:10px;color:#302213;font-weight:800;
+}
+.mini-box:after{
+content:"";position:absolute;top:-22px;left:0;
+width:100%;height:22px;background:#e0c18c;
+transform:skewX(-40deg);
+}
+.product:nth-child(2) .mini-box{background:linear-gradient(135deg,#a77b43,#63451f);transform:skewY(-8deg) scale(1.12)}
+.product:nth-child(3) .mini-box{background:linear-gradient(135deg,#d4b77e,#eee0bd)}
+.product:nth-child(4) .mini-box{transform:skewY(-8deg) rotate(7deg);border:3px dashed #e6c58e}
+.product:nth-child(5) .mini-box{background:linear-gradient(135deg,#292929,#777);border-color:var(--gold)}
+.product:nth-child(6) .mini-box{background:linear-gradient(135deg,#b38a50,#44301c);transform:skewY(-8deg) scale(1.18)}
+.product-info{padding:20px}
+.product-info h3{color:var(--gold);font-size:17px;margin-bottom:8px}
+.product-info p{color:#aaa;font-size:13px;min-height:52px}
+.product-info a{display:inline-block;color:var(--gold);font-size:13px;margin-top:13px}
+.features-grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
 }
 .feature{
- background:#242424;border:1px solid #51432b;
- padding:23px 15px;text-align:center;border-radius:9px;
+padding:25px;background:#191919;
+border:1px solid #383027;text-align:center;
 }
-.feature b{display:block;color:var(--gold);font-size:17px}
-.feature small{color:#bbb}
-
-/* Products */
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
-.product{
- background:var(--card);border:1px solid #403927;
- border-radius:10px;overflow:hidden;transition:.3s;
+.feature b{font-size:27px;color:var(--gold)}
+.feature h3{margin:8px 0;font-size:16px}
+.feature p{font-size:13px;color:#aaa}
+.contact{background:#151515}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-info p{color:#bbb;margin:12px 0}
+form{display:grid;gap:13px}
+input,textarea,select{
+width:100%;padding:14px;background:#222;
+border:1px solid #484038;color:white;
+font-family:inherit;border-radius:3px;
 }
-.product:hover{transform:translateY(-6px);border-color:var(--gold)}
-.product-visual{
- height:235px;position:relative;overflow:hidden;background:#34302a;
+textarea{min-height:110px;resize:vertical}
+footer{
+padding:30px 0;text-align:center;
+background:#090909;border-top:1px solid #393027;
 }
-.product-visual img{
- width:100%;height:100%;object-fit:cover;display:block;
- transition:transform .5s;
-}
-.product:hover .product-visual img{transform:scale(1.05)}
-.product-visual.fallback{
- display:flex;align-items:center;justify-content:center;
- background:radial-gradient(circle at center,#65543a,#28231c 72%);
-}
-.product-visual.fallback:before{
- content:"";width:125px;height:95px;display:block;
- background:linear-gradient(145deg,#d9bd83,#9c7943);
- clip-path:polygon(0 25%,50% 0,100% 25%,100% 80%,50% 100%,0 80%);
- filter:drop-shadow(0 12px 10px #000);
-}
-.product-visual.fallback:after{
- content:"NOVIN SHAMS";position:absolute;
- color:#f8e6bd;font-size:12px;font-weight:800;
- letter-spacing:2px;
-}
-.product-info{padding:21px}
-.product-info h3{color:var(--gold);font-size:19px;margin-bottom:8px}
-.product-info p{color:#bbb;font-size:13px;min-height:55px}
-.product-info a{display:inline-block;margin-top:13px;color:var(--gold);font-size:13px}
-
-/* About */
-.about{
- display:grid;grid-template-columns:1fr 1fr;
- gap:45px;align-items:center;
- background:#222;padding:35px;border:1px solid #403927;border-radius:12px;
-}
-.about-image{min-height:330px;border-radius:9px;overflow:hidden;background:#302a20}
-.about-image img{width:100%;height:100%;min-height:330px;object-fit:cover;display:block}
-.about h2{font-size:30px;color:var(--gold);margin-bottom:15px}
-.about p{color:#ccc;margin-bottom:15px}
-.about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
-.about-points span{color:#e8d5aa;font-size:13px}
-
-/* Services */
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{
- padding:27px;border:1px solid #51432b;
- background:#202020;border-radius:9px;transition:.25s;
-}
-.service:hover{border-color:var(--gold);transform:translateY(-4px)}
-.service-icon{font-size:30px;color:var(--gold);margin-bottom:10px}
-.service h3{color:var(--gold);margin-bottom:8px}
-.service p{color:#bbb;font-size:14px}
-
-/* Process */
-.process{
- display:grid;grid-template-columns:repeat(4,1fr);gap:15px;
-}
-.process-item{
- text-align:center;padding:22px 12px;background:#222;
- border:1px solid #403927;border-radius:8px;
-}
-.process-item b{display:block;color:var(--gold);font-size:18px}
-.process-item span{font-size:13px;color:#bbb}
-
-/* Contact */
-.contact{
- background:linear-gradient(120deg,#302516,#171717);
- border-top:1px solid #594526;border-bottom:1px solid #594526;
-}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
-.contact h2{color:var(--gold);font-size:30px;margin-bottom:10px}
-.contact p{color:#ddd}
-.contact-form{
- background:#222;padding:25px;border:1px solid #57472c;border-radius:10px;
-}
-.field{margin-bottom:15px}
-.field label{display:block;color:#e8d5aa;font-size:13px;margin-bottom:6px}
-.field input,.field textarea{
- width:100%;padding:12px;background:#171717;
- border:1px solid #51432b;border-radius:5px;color:white;outline:none;
-}
-.field input:focus,.field textarea:focus{border-color:var(--gold)}
-.field textarea{min-height:100px;resize:vertical}
-.form-note{font-size:11px;color:#aaa;margin-top:12px}
-
-/* Footer */
-footer{padding:30px 0;text-align:center;color:#aaa;font-size:12px}
 footer strong{color:var(--gold)}
-.footer-links{display:flex;justify-content:center;gap:20px;margin:12px 0}
-.footer-links a:hover{color:var(--gold)}
-
-@media(max-width:850px){
- nav{gap:12px;font-size:11px}
- .nav>.btn{padding:9px 12px;font-size:12px}
- .features{grid-template-columns:repeat(2,1fr)}
- .products{grid-template-columns:repeat(2,1fr)}
- .about{grid-template-columns:1fr}
- .services{grid-template-columns:1fr 1fr}
- .contact-grid{grid-template-columns:1fr}
+footer p{font-size:12px;color:#999;margin-top:8px}
+.notice{
+margin-top:18px;padding:12px;
+border:1px solid #59472c;color:#c9ae7b;
+font-size:12px;
 }
-@media(max-width:560px){
- .nav{min-height:72px;flex-wrap:wrap;padding:10px 0}
- nav{order:3;width:100%;overflow-x:auto;padding:7px 0;white-space:nowrap}
- .brand strong{font-size:17px}
- .logo{width:42px;height:42px}
- .hero{min-height:490px}
- .hero-content{padding:65px 0}
- .hero p{font-size:14px}
- .features{margin-top:15px}
- .products,.services,.process{grid-template-columns:1fr}
- .product-visual{height:225px}
- .section{padding:60px 0}
- .about{padding:20px}
- .about-points{grid-template-columns:1fr}
- .hero-actions .btn{width:100%}
+@media(max-width:800px){
+.nav{padding:13px 0}
+nav{order:3;width:100%;justify-content:center;gap:14px}
+.hero{min-height:570px}
+.hero-art{opacity:.22;left:-35px}
+.about-grid,.contact-grid{grid-template-columns:1fr}
+.product-grid{grid-template-columns:repeat(2,1fr)}
+.features-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.product-grid{grid-template-columns:1fr}
+.hero-content{padding:65px 0}
 }
 </style>
 </head>
 
 <body>
-
 <header>
- <div class="container nav">
-  <a href="#home" class="brand">
-   <div class="logo">ن</div>
-   <div>
-    <strong>نوین شمس</strong>
-    <small>NOVIN SHAMS</small>
-   </div>
-  </a>
-
-  <nav>
-   <a href="#home">صفحه اصلی</a>
-   <a href="#products">محصولات</a>
-   <a href="#services">خدمات</a>
-   <a href="#about">درباره ما</a>
-   <a href="#contact">تماس با ما</a>
-  </nav>
-
-  <a href="#contact" class="btn">استعلام قیمت</a>
- </div>
+<div class="container nav">
+<a href="#" class="logo">
+<div class="logo-icon">N</div>
+<div>
+<strong>NOVIN SHAMS</strong>
+<small>PACKAGING INDUSTRY</small>
+</div>
+</a>
+<nav>
+<a href="#home">خانه</a>
+<a href="#about">درباره ما</a>
+<a href="#products">محصولات</a>
+<a href="#features">توانمندی‌ها</a>
+<a href="#contact">تماس با ما</a>
+</nav>
+<a href="#contact" class="btn">درخواست قیمت</a>
+</div>
 </header>
 
 <main>
-
 <section class="hero" id="home">
- <div class="container">
-  <div class="hero-content">
-   <span class="hero-label">راهکارهای حرفه‌ای بسته‌بندی</span>
-   <div class="eyebrow">NOVIN SHAMS PACKAGING</div>
-   <h1>بسته‌بندی حرفه‌ای،<br><span class="gold">اعتبار ماندگار برند شما</span></h1>
-   <p>
-    تولید انواع کارتن و جعبه‌های بسته‌بندی با ابعاد و مشخصات سفارشی؛
-    راهکاری متناسب با نیاز محصولات و کسب‌وکار شما.
-   </p>
-   <div class="hero-actions">
-    <a href="#products" class="btn">مشاهده کاتالوگ محصولات</a>
-    <a href="#contact" class="btn btn-outline">درخواست مشاوره</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">NOVIN SHAMS | PACKAGING SOLUTIONS</div>
+<h1>بسته‌بندی حرفه‌ای،<br><span>اعتماد ماندگار</span></h1>
+<p>
+نوین شمس؛ همراه کسب‌وکارها در مسیر تولید انواع کارتن و بسته‌بندی.
+راهکارهایی متناسب با نیاز محصولات، بازار و برند شما.
+</p>
+<a href="#products" class="btn">مشاهده محصولات</a>
+<a href="#contact" class="btn outline">ارتباط با ما</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="box-art one"></div>
+<div class="box-art two"></div>
+</div>
 </section>
 
+<section id="about">
+<div class="container about-grid">
+<div class="about-visual">
+<div class="box-art"></div>
+</div>
+<div class="about-text">
+<div class="eyebrow">ABOUT NOVIN SHAMS</div>
+<h2>درباره <span style="color:var(--gold)">نوین شمس</span></h2>
+<div class="gold-line"></div>
+<p>
+نوین شمس با تمرکز بر تولید و ارائه راهکارهای بسته‌بندی کارتنی،
+در مسیر پاسخ‌گویی به نیاز صنایع و کسب‌وکارها فعالیت می‌کند.
+</p>
+<p>
+هدف ما ارائه بسته‌بندی متناسب با ابعاد، وزن، نوع محصول و هویت
+تجاری مشتریان است.
+</p>
+<a href="#contact" class="btn">درخواست همکاری</a>
+</div>
+</div>
+</section>
+
+<section class="products" id="products">
 <div class="container">
- <div class="features">
-  <div class="feature"><b>تولید سفارشی</b><small>ابعاد متناسب با سفارش</small></div>
-  <div class="feature"><b>کارتن سه و پنج‌لایه</b><small>انتخاب متناسب با محصول</small></div>
-  <div class="feature"><b>چاپ و بسته‌بندی</b><small>امکان اجرای طرح اختصاصی</small></div>
-  <div class="feature"><b>مشاوره سفارش</b><small>بررسی نیاز مشتری</small></div>
- </div>
+<div class="section-head">
+<div class="eyebrow">OUR PRODUCTS</div>
+<h2>کاتالوگ <span>محصولات</span></h2>
+<p>انواع راهکارهای بسته‌بندی متناسب با نیاز کسب‌وکار شما</p>
 </div>
 
-<section class="section" id="products">
- <div class="container">
-  <div class="section-head">
-   <h2>کاتالوگ محصولات نوین شمس</h2>
-   <p>انواع راهکارهای بسته‌بندی کارتنی برای سفارش‌های مختلف</p>
-  </div>
+<div class="product-grid">
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>کارتن سه‌لایه</h3>
+<p>مناسب بسته‌بندی محصولات سبک و کاربردهای عمومی.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
 
-  <div class="products">
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>کارتن پنج‌لایه</h3>
+<p>راهکار بسته‌بندی مقاوم برای محصولات سنگین‌تر.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
 
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1605600659873-d808a13e4d9a?auto=format&fit=crop&w=900&q=85" alt="کارتن سه لایه" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>کارتن سه‌لایه</h3>
-     <p>مناسب بسته‌بندی عمومی و محصولات با نیاز به محافظت متناسب.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>کارتن لمینتی</h3>
+<p>بسته‌بندی با ظاهر چاپی و جلوه بصری حرفه‌ای.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
 
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=85" alt="کارتن پنج لایه" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>کارتن پنج‌لایه</h3>
-     <p>راهکار بسته‌بندی چندلایه برای محصولات سنگین‌تر و حمل‌ونقل.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>کارتن دایکاتی</h3>
+<p>تولید بسته‌بندی با قالب و فرم اختصاصی.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
 
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=85" alt="جعبه بسته بندی اختصاصی" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>جعبه بسته‌بندی اختصاصی</h3>
-     <p>تولید جعبه متناسب با ابعاد و مشخصات محصول شما.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>کارتن چاپی</h3>
+<p>امکان طراحی بسته‌بندی متناسب با هویت برند.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
 
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=85" alt="کارتن چاپی" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>کارتن چاپی</h3>
-     <p>بسته‌بندی با قابلیت چاپ طرح و مشخصات برند سفارش‌دهنده.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
-
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=900&q=85" alt="جعبه لمینتی" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>جعبه لمینتی</h3>
-     <p>بسته‌بندی با قابلیت اجرای طرح‌های گرافیکی و چاپ اختصاصی.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
-
-   <article class="product">
-    <div class="product-visual">
-     <img src="https://images.unsplash.com/photo-1589363360147-4f2d51541551?auto=format&fit=crop&w=900&q=85" alt="کارتن دایکاتی" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('fallback')">
-    </div>
-    <div class="product-info">
-     <h3>کارتن دایکاتی</h3>
-     <p>تولید جعبه با قالب و فرم اختصاصی بر اساس نیاز محصول.</p>
-     <a href="#contact">درخواست استعلام ←</a>
-    </div>
-   </article>
-
-  </div>
- </div>
+<article class="product">
+<div class="product-visual"><div class="mini-box"></div></div>
+<div class="product-info">
+<h3>بسته‌بندی صادراتی</h3>
+<p>راهکارهای بسته‌بندی متناسب با نیاز حمل‌ونقل و صادرات.</p>
+<a href="#contact">استعلام قیمت ←</a>
+</div>
+</article>
+</div>
+</div>
 </section>
 
-<section class="section" id="about">
- <div class="container">
-  <div class="about">
-   <div class="about-image">
-    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85" alt="محیط صنعتی و تولید" loading="lazy" onerror="this.style.display='none'">
-   </div>
-   <div>
-    <h2>درباره نوین شمس</h2>
-    <p>
-     نوین شمس با تمرکز بر تولید و ارائه راهکارهای بسته‌بندی کارتنی،
-     امکان بررسی و اجرای سفارش‌های متناسب با نیاز مشتریان را فراهم می‌کند.
-    </p>
-    <p>
-     از انتخاب نوع کارتن تا بررسی ابعاد، چاپ و شکل نهایی بسته‌بندی،
-     هدف ارائه راهکاری متناسب با محصول و نیاز کسب‌وکار شماست.
-    </p>
-    <div class="about-points">
-     <span>✓ تولید سفارشی</span>
-     <span>✓ تنوع محصولات</span>
-     <span>✓ خدمات چاپ</span>
-     <span>✓ بررسی سفارش</span>
-    </div>
-    <a href="#contact" class="btn">ارتباط با واحد فروش</a>
-   </div>
-  </div>
- </div>
+<section id="features">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">WHY NOVIN SHAMS</div>
+<h2>مزیت‌های <span>همکاری</span></h2>
+<p>بسته‌بندی متناسب با محصول و نیاز مشتری</p>
+</div>
+<div class="features-grid">
+<div class="feature">
+<b>01</b>
+<h3>تولید سفارشی</h3>
+<p>امکان بررسی ابعاد و مشخصات موردنیاز سفارش</p>
+</div>
+<div class="feature">
+<b>02</b>
+<h3>تنوع محصولات</h3>
+<p>راهکارهای مختلف بسته‌بندی کارتنی</p>
+</div>
+<div class="feature">
+<b>03</b>
+<h3>مشاوره و استعلام</h3>
+<p>ارتباط با مجموعه برای بررسی سفارش و دریافت قیمت</p>
+</div>
+</div>
+</div>
 </section>
 
-<section class="section" id="services">
- <div class="container">
-  <div class="section-head">
-   <h2>خدمات و توانمندی‌ها</h2>
-   <p>خدمات مرتبط با تولید و آماده‌سازی بسته‌بندی کارتنی</p>
-  </div>
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">CONTACT US</div>
+<h2>درخواست <span>استعلام قیمت</span></h2>
+<p>اطلاعات سفارش خود را ثبت کنید تا برای پیگیری آماده باشد.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h3 style="color:var(--gold)">ارتباط با نوین شمس</h3>
+<p>برای دریافت اطلاعات محصولات، مشاوره و ثبت سفارش با مجموعه در ارتباط باشید.</p>
+<p>✉ ایمیل: در انتظار ثبت ایمیل رسمی شرکت</p>
+<p>☎ تلفن: در انتظار ثبت شماره تماس شرکت</p>
+<p>📍 نشانی: در انتظار ثبت نشانی رسمی شرکت</p>
+<div class="notice">اطلاعات تماس این نسخه آزمایشی است و پس از تأیید شرکت تکمیل خواهد شد.</div>
+</div>
 
-  <div class="services">
-   <div class="service">
-    <div class="service-icon">▤</div>
-    <h3>چاپ فلکسو</h3>
-    <p>اجرای چاپ روی بسته‌بندی کارتنی متناسب با طرح و مشخصات سفارش.</p>
-   </div>
-   <div class="service">
-    <div class="service-icon">◇</div>
-    <h3>دایکات</h3>
-    <p>برش و فرم‌دهی جعبه با قالب اختصاصی و شکل موردنظر مشتری.</p>
-   </div>
-   <div class="service">
-    <div class="service-icon">▧</div>
-    <h3>لمینت</h3>
-    <p>ترکیب لایه‌های چاپی و ورق کارتن برای بسته‌بندی اختصاصی.</p>
-   </div>
-  </div>
- </div>
+<form id="quoteForm">
+<input name="name" placeholder="نام و نام خانوادگی" required>
+<input name="phone" placeholder="شماره تماس" required>
+<select name="product" required>
+<option value="">نوع محصول موردنظر</option>
+<option>کارتن سه‌لایه</option>
+<option>کارتن پنج‌لایه</option>
+<option>کارتن لمینتی</option>
+<option>کارتن دایکاتی</option>
+<option>کارتن چاپی</option>
+<option>بسته‌بندی صادراتی</option>
+</select>
+<textarea name="details" placeholder="ابعاد، تعداد و توضیحات سفارش"></textarea>
+<button class="btn" type="submit">ثبت درخواست</button>
+<p id="formMessage" style="font-size:12px;color:var(--gold)"></p>
+</form>
+</div>
+</div>
 </section>
-
-<section class="section">
- <div class="container">
-  <div class="section-head">
-   <h2>مراحل ثبت سفارش</h2>
-   <p>فرآیند پیشنهادی برای بررسی و پیگیری درخواست مشتری</p>
-  </div>
-  <div class="process">
-   <div class="process-item"><b>۱. ثبت درخواست</b><span>ارسال مشخصات محصول</span></div>
-   <div class="process-item"><b>۲. بررسی سفارش</b><span>بررسی ابعاد و نوع کارتن</span></div>
-   <div class="process-item"><b>۳. اعلام پیشنهاد</b><span>ارائه پیش‌فاکتور پس از بررسی</span></div>
-   <div class="process-item"><b>۴. پیگیری سفارش</b><span>هماهنگی مراحل بعدی</span></div>
-  </div>
- </div>
-</section>
-
-<section class="section contact" id="contact">
- <div class="container contact-grid">
-  <div>
-   <h2>درخواست استعلام قیمت</h2>
-   <p>
-    برای دریافت پیشنهاد قیمت، مشخصات محصول و نیاز بسته‌بندی خود را
-    در فرم وارد کنید. واحد فروش می‌تواند پس از ثبت اطلاعات با شما تماس بگیرد.
-   </p>
-   <br>
-   <p class="gold">NOVIN SHAMS | تولید و بسته‌بندی کارتن</p>
-   <p>اطلاعات تماس رسمی شرکت باید در این قسمت ثبت شود.</p>
-  </div>
-
-  <form class="contact-form" id="quoteForm">
-   <div class="field">
-    <label for="customer">نام و نام خانوادگی</label>
-    <input id="customer" name="customer" required placeholder="نام شما">
-   </div>
-   <div class="field">
-    <label for="phone">شماره تماس</label>
-    <input id="phone" name="phone" required inputmode="tel" placeholder="شماره تماس">
-   </div>
-   <div class="field">
-    <label for="product">نوع محصول موردنظر</label>
-    <input id="product" name="product" placeholder="مثلاً کارتن پنج‌لایه">
-   </div>
-   <div class="field">
-    <label for="details">توضیحات سفارش</label>
-    <textarea id="details" name="details" placeholder="ابعاد، تعداد و توضیحات سفارش"></textarea>
-   </div>
-   <button type="submit" class="btn">ارسال درخواست</button>
-   <p class="form-note">
-    برای فعال شدن ارسال واقعی فرم، باید ایمیل رسمی یا سامانه دریافت سفارش شرکت به سایت متصل شود.
-   </p>
-  </form>
- </div>
-</section>
-
 </main>
 
 <footer>
- <div class="container">
-  <strong>نوین شمس | NOVIN SHAMS</strong>
-  <div class="footer-links">
-   <a href="#home">صفحه اصلی</a>
-   <a href="#products">محصولات</a>
-   <a href="#services">خدمات</a>
-   <a href="#contact">تماس با ما</a>
-  </div>
-  تولید و بسته‌بندی کارتن
-  <br>
-  تمام حقوق این وب‌سایت محفوظ است.
- </div>
+<div class="container">
+<strong>NOVIN SHAMS</strong>
+<p>راهکارهای حرفه‌ای بسته‌بندی کارتنی</p>
+<p>© تمامی حقوق این طرح برای نوین شمس محفوظ است.</p>
+<p class="notice">این وب‌سایت صرفاً یک نسخه آزمایشی و نمایشی است. نسخه نهایی پس از تأیید مدیریت و تکمیل اطلاعات رسمی اجرا خواهد شد.</p>
+</div>
 </footer>
 
 <script>
 document.getElementById('quoteForm').addEventListener('submit',function(e){
- e.preventDefault();
- alert('فرم نمایشی است و هنوز به ایمیل یا سامانه دریافت سفارش شرکت متصل نشده است. برای فعال‌سازی باید اطلاعات تماس رسمی شرکت ثبت شود.');
+e.preventDefault();
+document.getElementById('formMessage').textContent=
+'درخواست شما در این نسخه نمایشی ثبت نشده است؛ برای فعال‌سازی فرم باید سرویس دریافت اطلاعات متصل شود.';
 });
 </script>
-
 </body>
 </html>
